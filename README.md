@@ -1,5 +1,7 @@
 # Delete Teams Messages Script
 
+[![License: Lagom](https://img.shields.io/badge/license-lagom-9E2B25)](https://klppl.github.io/lagom-license/)
+
 A browser console script that bulk-deletes your own messages in a Microsoft Teams web conversation, while protecting the N most recent messages from deletion.
 
 Based on [dsci4-hacks](https://github.com/dsci4-hacks), originally by [kiki67100](https://gist.github.com/kiki67100).
